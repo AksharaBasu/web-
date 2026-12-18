@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshara Basu | Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf8ff;
+            color: #29243b;
+            min-height: 100vh;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #29213d;
+            color: white;
+            padding: 12px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h3 {
+            font-size: 16px;
+            font-weight: normal;
+        }
+
+        nav a {
+            color: #e8e1f2;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 13px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: white;
+            border-bottom: 2px solid #b99af5;
+            padding-bottom: 5px;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 620px;
+            margin: 65px auto;
+            padding: 0 15px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #29213d;
+        }
+
+        .hero p {
+            color: #777184;
+            font-size: 14px;
+            line-height: 1.7;
+            max-width: 480px;
+        }
+
+        /* Buttons */
+        .buttons {
+            margin-top: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 10px 17px;
+            margin-right: 8px;
+            font-size: 13px;
+            border-radius: 3px;
+            background-color: #7050a5;
+            color: white;
+            border: 1px solid #7050a5;
+        }
+
+        .btn.secondary {
+            background-color: transparent;
+            color: #7050a5;
+        }
+
+        .btn:hover {
+            background-color: #4f367c;
+            color: white;
+        }
+
+        /* About Section */
+        .about {
+            margin-top: 18px;
+            background-color: white;
+            border: 1px solid #e5deef;
+            border-radius: 4px;
+            padding: 18px;
+        }
+
+        .about h2 {
+            font-family: Georgia, serif;
+            font-size: 19px;
+            margin-bottom: 10px;
+            color: #29213d;
+        }
+
+        .about p {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #514c5b;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            color: #898394;
+            font-size: 12px;
+            margin-top: 60px;
+            padding-bottom: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .container {
+                margin-top: 45px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h3>Akshara Basu</h3>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Hi, I'm Akshara Basu.</h1>
+
+            <p>
+                Computer Science & Engineering student at
+                Coorg Institute of Technology.
+                I like building small, useful things for the web.
+            </p>
+
+            <div class="buttons">
+                <a href="resume.html" class="btn">View resume</a>
+                <a href="biodata.html" class="btn secondary">
+                    View bio-data
+                </a>
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>About this site</h2>
+
+            <p>
+                This is my personal website for the Web Technology Lab
+                (BCSL504). It has a resume page and a bio-data page,
+                built with HTML, CSS, JavaScript and jQuery.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Akshara Basu
+    </footer>
+
+</body>
+</html>
